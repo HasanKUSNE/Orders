@@ -1,0 +1,20 @@
+@Orders.Adapters.Inbound.WebApi_HostAddress = http://localhost:5177
+
+# GET {{Orders.Adapters.Inbound.WebApi_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###
+
+### Create order
+POST https://localhost:7120/api/orders
+Content-Type: application/json
+
+{
+  "orderId": "11111111-1111-1111-1111-111111111111",
+  "lines": [
+    { "sku": "SKU-1", "quantity": 2, "unitPrice": 10.0 }
+  ]
+}
+
+### Get order
+GET https://localhost:7120/api/orders/11111111-1111-1111-1111-111111111111

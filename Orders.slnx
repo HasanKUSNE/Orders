@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Orders.Adapters.Inbound.WebApi/Orders.Adapters.Inbound.WebApi.csproj" />
+  <Project Path="Orders.Adapters.Outbound.Persistence/Orders.Adapters.Outbound.Persistence.csproj" />
+  <Project Path="Orders.Application/Orders.Application.csproj" />
+  <Project Path="Orders.Domain/Orders.Domain.csproj" />
+</Solution>
